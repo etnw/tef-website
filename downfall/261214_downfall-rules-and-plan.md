@@ -42,11 +42,21 @@ Naming and date (sources differ):
 
 These are the things I cannot take from the two articles and will not guess:
 
-1. **Disc distribution.** [1] says each of two players gets two sets of 1-5. [2] says each player starts with ten discs, five on each side. These do not clearly describe the same layout. I need the official rule sheet to know which discs sit on which side, and whether "all their discs" means five or ten.
+1. **Chip distribution.** Largely resolved by the user's description and photo, see 2.4. Still to confirm: exactly which chips are visible from your own side, and whether winning needs all ten chips of a player or one set of five.
 2. **What counts as one turn.** Whether a turn is a free rotation of any amount and direction, or a limited number of steps, is not stated.
 3. **Exact geometry.** Pocket positions, transfer angles and coupling offsets exist only in a commented-out table for the MB "Kompakt" edition [1], and the current edition differs [1]. Treat all numbers as placeholders until verified.
 4. **Whether the order rule is per side or overall**, and what happens to a round after a loss (the other player continues? the game ends?). [1] says "the round is lost for the player"; [2] says "loses the game".
 5. **Four-player rules** are only mentioned. Out of scope for your four modes.
+
+### 2.4 Confirmed by the user (from their own copy and a photo of an MB Games edition, box text "2 or 4 players")
+
+Terms: "chips" are the numbered pieces, "wheels" are the rotating parts.
+
+- Each player has two sets of chips numbered 1 to 5 (ten chips). One set sits on each side of the board, consistent with [1] (two sets per player) and [2] (ten per player, five on each side).
+- On one side, the two chip colours are stored in a left hopper and a right hopper at the top of the board (in the photo: green on the left, red on the right). Each hopper feeds wheel 1 through its own entrance, at roughly 10 o'clock and 2 o'clock. This matches the two entrance angles (20 and 160 degrees) in the commented table in [1].
+- Wheel layout in the photo, top to bottom: wheel 1 centre top; wheel 2 right; wheel 3 left; wheel 4 right; wheel 5 bottom left; tray at the bottom right. This matches the transfer chain 1 to 2, 2 to 3 or 4, 3 to 4 or 5, 4 to 5, 5 to tray.
+- The two wheels of a pair are coupled: when a player turns wheel n on their side, wheel n on the other side turns with it. Chips in the coupled wheel move too.
+- The box text, as far as readable in the photo, says the opponent's chips are hidden from you, so beware of helping them by mistake. How much of the opponent's chips can be seen on your own side is still to confirm.
 
 The official rule sheet is linked from [2] (hasbro.com, rules PDF). This session's network blocks hasbro.com, and I did not open it. Resolving point 1 and 2 needs that PDF, or your own copy of the rules, or BoardGameGeek (also linked from [1] and [2]).
 
